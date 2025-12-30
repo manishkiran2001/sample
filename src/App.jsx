@@ -3,10 +3,9 @@ import Props from "./Props.jsx";
 import { zomatoFoods } from "./data.js";
 import DefaultProps from "./DefaultProps.jsx";
 
-
 function App() {
   return (
-    <DefaultProps name="manish" age={24} mobileNo={8474884857}/>
+    <DefaultProps name="manish" age={23} mobileNo={8474884857} />
     // <Props/>
     // <div
     //   style={{
